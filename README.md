@@ -114,6 +114,7 @@ Happy Coding! 🚀
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SONALISINHA01/leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/SONALISINHA01/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/SONALISINHA01/leetcode/tree/main/0354-russian-doll-envelopes/) | Hard |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SONALISINHA01/leetcode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/SONALISINHA01/leetcode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/SONALISINHA01/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -398,6 +399,7 @@ Happy Coding! 🚀
 | [0836-rectangle-overlap](https://github.com/SONALISINHA01/leetcode/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/SONALISINHA01/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1175-prime-arrangements](https://github.com/SONALISINHA01/leetcode/tree/main/1175-prime-arrangements/) | Easy |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/SONALISINHA01/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1406-stone-game-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1406-stone-game-iii/) | Hard |
 | [2761-prime-pairs-with-target-sum](https://github.com/SONALISINHA01/leetcode/tree/main/2761-prime-pairs-with-target-sum/) | Medium |
@@ -467,6 +469,7 @@ Happy Coding! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/SONALISINHA01/leetcode/tree/main/0062-unique-paths/) | Medium |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -580,6 +583,7 @@ Happy Coding! 🚀
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/SONALISINHA01/leetcode/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 | [2761-prime-pairs-with-target-sum](https://github.com/SONALISINHA01/leetcode/tree/main/2761-prime-pairs-with-target-sum/) | Medium |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/SONALISINHA01/leetcode/tree/main/3326-minimum-division-operations-to-make-array-non-decreasing/) | Medium |
 ## Geometry
@@ -642,4 +646,20 @@ Happy Coding! 🚀
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/SONALISINHA01/leetcode/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/SONALISINHA01/leetcode/tree/main/0968-binary-tree-cameras/) | Hard |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/SONALISINHA01/leetcode/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
