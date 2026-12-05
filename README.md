@@ -437,6 +437,7 @@ Happy Coding! 🚀
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/SONALISINHA01/leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/SONALISINHA01/leetcode/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SONALISINHA01/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SONALISINHA01/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SONALISINHA01/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting Sort
@@ -517,11 +518,13 @@ Happy Coding! 🚀
 | [0032-longest-valid-parentheses](https://github.com/SONALISINHA01/leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0224-basic-calculator](https://github.com/SONALISINHA01/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0726-number-of-atoms](https://github.com/SONALISINHA01/leetcode/tree/main/0726-number-of-atoms/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SONALISINHA01/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/SONALISINHA01/leetcode/tree/main/0258-add-digits/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SONALISINHA01/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SONALISINHA01/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
