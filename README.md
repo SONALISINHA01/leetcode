@@ -415,6 +415,7 @@ Happy Coding! 🚀
 | [3871-count-commas-in-range-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/SONALISINHA01/leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/SONALISINHA01/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -440,6 +441,7 @@ Happy Coding! 🚀
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SONALISINHA01/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SONALISINHA01/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/SONALISINHA01/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -525,6 +527,7 @@ Happy Coding! 🚀
 | [0258-add-digits](https://github.com/SONALISINHA01/leetcode/tree/main/0258-add-digits/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SONALISINHA01/leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SONALISINHA01/leetcode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/SONALISINHA01/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
