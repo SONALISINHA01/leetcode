@@ -279,6 +279,7 @@ Happy Coding! 🚀
 | [3903-smallest-stable-index-i](https://github.com/SONALISINHA01/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SONALISINHA01/leetcode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SONALISINHA01/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -353,6 +354,7 @@ Happy Coding! 🚀
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/SONALISINHA01/leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SONALISINHA01/leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SONALISINHA01/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
